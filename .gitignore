@@ -1,0 +1,62 @@
+# Data (large, download from PhysioNet)
+data/training2017/
+data/afdb/
+data/*.zip
+data/**/*.dat
+data/**/*.hea
+data/**/*.atr
+data/**/*.qrs
+!data/REFERENCE-v3.csv
+!data/ptbxl_database.csv
+
+# Python
+.venv/
+.venv_dl/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.egg-info/
+
+# Heavy generated artefacts (rebuildable)
+study_guide/results/cnn_data.npz
+study_guide/results/*.pt
+study_guide/results/*.npy
+study_guide/results/*.mp4
+study_guide/results/*_log.txt
+**/__pycache__/
+
+# OS / editors
+.DS_Store
+~$*
+*.swp
+.Trash/
+
+# Build intermediates
+*.tmp
+.tmp/
+
+# Plans and meeting docs stay local for now (code-only first push)
+AF_Project_Preliminary_Plan*
+Update_to_Georgi*
+study_guide/
+meeting_2026-12-11/*.md
+meeting_2026-12-11/*.docx
+meeting_2026-12-11/*.pdf
+meeting_2026-12-11/*.pptx
+meeting_2026-12-11/figures/
+meeting_2026-12-11/*.py
+meeting_2026-12-11/*.sh
+meeting_2026-12-11/notebooks/*.ipynb
+meeting_2026-12-11/notebooks/*.html
+!meeting_2026-12-11/notebooks/nb_tools.py
+!meeting_2026-12-11/notebooks/make_*.py
+
+# Feasibility artefacts
+feasibility/results/
+feasibility/results_log.txt
+feasibility/__pycache__/
+literature/__pycache__/
+literature/abstracts/
+literature/counts_*.txt
+literature/papers_*.txt
+data/
